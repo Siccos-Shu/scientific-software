@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 360">
+ <defs><linearGradient id="g" x1="0" x2="1"><stop stop-color="#092b49"/><stop offset="1" stop-color="#0a4f68"/></linearGradient></defs>
+ <rect width="900" height="360" rx="28" fill="url(#g)"/>
+ <g stroke="#9bd8ff" fill="none" opacity=".7">
+  <path d="M50 285H850M90 40V310" stroke-width="2"/>
+  <path d="M100 265 C190 235,205 120,285 122 S390 245,470 185 S570 65,650 100 S735 250,830 160" stroke-width="5"/>
+  <path d="M115 205 L190 170 L270 190 L345 120 L435 145 L530 95 L615 130 L710 80 L810 120" stroke-width="3" stroke-dasharray="7 9"/>
+ </g>
+ <g fill="#fff" font-family="Georgia, serif">
+  <text x="115" y="95" font-size="48">∫ f(x) dx</text><text x="540" y="245" font-size="46">Σ (x − μ)²</text>
+  <text x="345" y="74" font-size="32">y = ax + b</text><text x="370" y="300" font-size="30">dy/dt = f(t,y)</text>
+ </g>
+ <text x="45" y="334" fill="#d8f2ff" font-family="Arial" font-size="21" font-weight="700">Numerical methods • Statistics • Regression • Design of experiments</text>
+</svg>

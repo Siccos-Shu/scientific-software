@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 360">
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1"><stop stop-color="#e6f5ff"/><stop offset="1" stop-color="#edfdf8"/></linearGradient>
+    <linearGradient id="pill" x1="0" x2="1"><stop stop-color="#0ea5e9"/><stop offset="1" stop-color="#0f766e"/></linearGradient>
+  </defs>
+  <rect width="900" height="360" rx="28" fill="url(#bg)"/>
+  <g opacity=".16" stroke="#0f5c91" stroke-width="2">
+    <path d="M60 90h110m-55-55v110M720 72h105m-52-52v105"/>
+    <circle cx="760" cy="250" r="72"/><circle cx="760" cy="250" r="35"/>
+  </g>
+  <g transform="translate(95 82)">
+    <rect x="0" y="55" width="250" height="95" rx="48" fill="url(#pill)" transform="rotate(-18 125 102)"/>
+    <path d="M123 61l31 84" stroke="white" stroke-width="6" opacity=".8" transform="rotate(-18 125 102)"/>
+    <circle cx="65" cy="205" r="24" fill="#60a5fa" opacity=".8"/><circle cx="120" cy="220" r="15" fill="#34d399"/>
+  </g>
+  <g transform="translate(485 72)" fill="none" stroke="#0f766e" stroke-width="7" stroke-linecap="round">
+    <path d="M40 0c115 55 115 205 0 260M230 0c-115 55-115 205 0 260"/>
+    <path d="M72 35h126M56 82h158M48 130h174M56 178h158M72 225h126" stroke-width="4" opacity=".75"/>
+  </g>
+  <g fill="#0b4a70" font-family="Arial, sans-serif">
+    <text x="38" y="322" font-size="24" font-weight="700">Pharmaceutical sciences</text>
+    <text x="642" y="322" font-size="18" text-anchor="middle">PK • Quality • Biotechnology • QSPR</text>
+  </g>
+</svg>
