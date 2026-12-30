@@ -1,4 +1,4 @@
-# Free Process Engineering Software — V2.1
+# Free Process Engineering Software — V2.2
 
 Version prête pour GitHub Pages.
 
@@ -38,3 +38,6 @@ Il suffit d'ouvrir `index.html` dans un navigateur.
 ## Mise à jour
 
 Pour publier une nouvelle version, remplacer ou modifier les fichiers du dépôt puis effectuer un commit. GitHub Pages republiera automatiquement le site.
+
+## V2.2
+DIST2 (Ref 242) is available through GitHub Releases. The home page links to its catalogue entry. The freeware license is included as LICENSE.txt. Other software remains available on request.

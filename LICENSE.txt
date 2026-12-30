@@ -1,0 +1,42 @@
+SCIENTIFIC SOFTWARE – FREEWARE LICENSE
+Version 1.0 – December 2026
+Copyright © 2026 Stéphane HATTOU. All rights reserved.
+
+1. Ownership
+The software, executable files, original implementation of algorithms, documentation, graphical interfaces and accompanying examples remain the intellectual property of Stéphane HATTOU, to the extent of his rights and subject to third-party rights. No ownership is transferred. Third-party components remain governed by their own applicable licenses, which this license does not restrict.
+
+2. Permitted use
+The software is provided free of charge. Individuals and organizations are granted a non-exclusive, non-transferable, royalty-free license to install and use the software for personal, educational, academic, scientific research and internal professional and industrial purposes, including within commercial enterprises. Users may reproduce and publish calculation results, with appropriate acknowledgment where the software contributes materially to a scientific or technical publication.
+
+3. Restrictions
+Without prior written authorization, users may not sell, rent, commercially distribute or redistribute the software, modify it or create derivative versions, remove copyright notices, decompile, disassemble, reverse-engineer or circumvent technical restrictions or expiration dates, except to the extent permitted by mandatory law. Nothing restricts statutory rights, including necessary backup copies, observation, study, testing and interoperability under Article L122-6-1 of the French Intellectual Property Code. Rights granted under applicable third-party licenses and mandatory platform terms are unaffected. Users are encouraged to share official download links instead of executable files.
+
+4. Source code
+The author's software is distributed in executable form only. This license does not grant access to the author's source code. Free availability does not constitute an open-source license.
+
+5. Scientific validation
+The software implements scientific, mathematical, engineering or financial methods involving assumptions, approximations and limitations. Users are responsible for checking inputs, understanding the methods, assessing applicability, independently validating results and determining suitability. The software must not be the sole basis for safety-critical, medical, industrial or financial decisions.
+
+6. Disclaimer of warranty
+The software is provided AS IS, without express or implied warranties to the maximum extent permitted by applicable law. The author does not guarantee accuracy, completeness, reliability or fitness for a particular purpose.
+
+7. Limitation of liability
+To the maximum extent permitted by applicable law, the author shall not be liable for damages, financial losses, operational failures or other consequences arising from use or inability to use the software. Nothing excludes liability or mandatory protections that cannot lawfully be excluded.
+
+8. Updates and support
+The author has no obligation to provide support, maintenance, corrections or updates, except as required by mandatory law. New versions may be released at the author's discretion.
+
+9. Validity period
+Certain versions may have a predefined expiration date and may cease operating after that date. Consult the documentation or official website for updated versions.
+
+10. Termination
+The rights granted terminate upon failure to comply with the license, subject to applicable law.
+
+11. Applicable law
+French law governs this license, without prejudice to mandatory protections applicable in other jurisdictions.
+
+12. Official distribution
+https://siccos-shu.github.io/scientific-software/
+https://github.com/Siccos-Shu
+
+Stéphane HATTOU – Scientific & Process Engineering Software
